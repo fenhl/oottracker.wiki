@@ -2,6 +2,6 @@ Where do you play OoT/OoTR?
 
 * [BizHawk](instructions-auto-bizhawk)
 * [RetroArch](instructions-auto-retroarch)
-* other console or emulator (sorry, this part of the guide is not yet written)
+* [other console or emulator](instructions-auto-other)
 
-If you're not sure or have a different answer, please ask for help in #setup-support on the OoTR Discord.
+If you're not sure, please ask for help in #setup-support on the OoTR Discord.
