@@ -7,7 +7,7 @@
         [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072;
         iex ((New-Object System.Net.WebClient).DownloadString('https://raw.githubusercontent.com/fenhl/bizhawk-co-op/bizhawk-2.5.2/bizhawk-co-op.ps1'))
         ```
-2. Open your BizHawk folder (the one with `EmuHawk.exe` in it). If there's no folder named `ExternalTools` inside it, create one.
+2. Open your BizHawk folder (the one with `EmuHawk.exe` in it; if you followed the Multiworld instructions above, it will be in your Downloads folder). If there's no folder named `ExternalTools` inside it, create one.
 3. Download [oottracker for BizHawk](https://github.com/fenhl/oottracker/releases/latest/download/oottracker-bizhawk-win64.zip).
 4. Open the downloaded archive and move the files `OotAutoTracker.dll` and `oottracker.dll` into the `ExternalTools` folder.
 5. Open BizHawk (`EmuHawk.exe`).
