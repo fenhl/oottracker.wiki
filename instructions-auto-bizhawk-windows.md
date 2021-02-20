@@ -1,4 +1,4 @@
-1. You will need BizHawk version 2.6. To set up BizHawk 2.6 for Multiworld: (instructions taken [from the OoTR wiki](https://wiki.ootrandomizer.com/index.php?title=Multiworld#The_Recommended_Method) and updated for BizHawk 2.6)
+1. You will need BizHawk version 2.6. To set up BizHawk 2.6 for Multiworld:
     1. Press <kbd>Windows</kbd><kbd>R</kbd> to open the Run window. Enter `powershell` and click OK.
     2. Paste the following into PowerShell, press Return, and then follow the instructions that appear (Say yes when PowerShell prompts you to install the `bizhawk_prereqs.exe` file):
         ```posh
