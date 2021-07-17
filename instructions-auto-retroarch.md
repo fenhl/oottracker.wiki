@@ -1,6 +1,6 @@
 On which operating system are you running RetroArch?
 
 * [Windows](instructions-auto-retroarch-windows)
-* macOS (sorry, this part of the guide is not yet written)
+* [macOS](instructions-auto-retroarch-macos)
 
 If you're not sure or have a different answer, please ask for help in #setup-support on the OoTR Discord.
